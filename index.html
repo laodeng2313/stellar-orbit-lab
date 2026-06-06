@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stellar Orbit Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="stage" aria-label="Interactive stellar orbit canvas">
+        <canvas id="sky" aria-hidden="true"></canvas>
+        <div class="hud">
+          <div>
+            <p class="eyebrow">creative coding</p>
+            <h1>Stellar Orbit Lab</h1>
+            <p class="lede">A tiny generative starfield that bends around your pointer and sketches constellations on click.</p>
+          </div>
+          <div class="stats" aria-label="Simulation statistics">
+            <span><strong id="starCount">0</strong> stars</span>
+            <span><strong id="linkCount">0</strong> links</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Simulation controls">
+        <div class="control-row">
+          <label for="density">Density</label>
+          <input id="density" type="range" min="90" max="360" value="220">
+        </div>
+        <div class="control-row">
+          <label for="gravity">Gravity</label>
+          <input id="gravity" type="range" min="0" max="100" value="45">
+        </div>
+        <div class="control-row">
+          <label for="trails">Trails</label>
+          <input id="trails" type="range" min="0" max="90" value="46">
+        </div>
+        <div class="buttons">
+          <button id="spark" type="button">Spark</button>
+          <button id="reset" type="button">Reset</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
